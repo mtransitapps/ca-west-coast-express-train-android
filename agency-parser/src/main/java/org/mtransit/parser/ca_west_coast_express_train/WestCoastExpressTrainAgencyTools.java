@@ -45,12 +45,6 @@ public class WestCoastExpressTrainAgencyTools extends DefaultAgencyTools {
 		return KEEP;
 	}
 
-	@NotNull
-	@Override
-	public Integer getAgencyRouteType() {
-		return MAgency.ROUTE_TYPE_TRAIN;
-	}
-
 	@Override
 	public boolean defaultRouteIdEnabled() {
 		return true;
@@ -105,15 +99,6 @@ public class WestCoastExpressTrainAgencyTools extends DefaultAgencyTools {
 		return true;
 	}
 
-	private static final String AGENCY_COLOR_VIOLET = "87189D"; // VIOLET (from GTFS)
-
-	private static final String AGENCY_COLOR = AGENCY_COLOR_VIOLET;
-
-	@NotNull
-	@Override
-	public String getAgencyColor() {
-		return AGENCY_COLOR;
-	}
 
 	@Override
 	public boolean cleanMergedServiceIds() {

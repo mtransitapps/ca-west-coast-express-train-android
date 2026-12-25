@@ -1,0 +1,13 @@
+{
+    "target_route_type_id": 2,
+    "other_known_route_type_ids": [
+        0,
+        1,
+        3,
+        4,
+        715
+    ],
+    "other_known_route_type_ids_comment": "Bus, Light rail & Ferry agency module(s) released",
+    "default_color": "87189D",
+    "default_color_comment": "VIOLET (from GTFS)"
+}
